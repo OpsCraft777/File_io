@@ -1,0 +1,3 @@
+Anna,87.
+Mane,92.
+Lilit,70.

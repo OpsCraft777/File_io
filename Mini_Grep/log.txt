@@ -1,0 +1,4 @@
+[INFO] Server started
+[ERROR] Disk is full
+[INFO] User Anna logged in
+[ERROR] Connection lost.
